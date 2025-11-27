@@ -1,0 +1,6 @@
+node_modules/
+.env
+log.txt
+task.txt
+.DS_Store
+Thumbs.db
